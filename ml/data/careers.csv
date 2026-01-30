@@ -1,0 +1,7 @@
+career,description,required_skills,interest_tags
+Frontend Developer,Build user interfaces and interactions,"programming,design,communication","web,frontend"
+Backend Developer,Server-side systems and APIs,"programming,problem_solving,analytics","web,backend"
+Data Scientist,Analyze data and create ML models,"analytics,programming,problem_solving","data,ml"
+UX Designer,Design user experiences and interfaces,"design,communication","design,ux"
+DevOps Engineer,Maintain infrastructure and CI/CD,"devops,programming,problem_solving","devops,cloud"
+Product Manager,Define product strategy and coordinate teams,"communication,product,analytics","product,strategy"

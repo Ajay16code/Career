@@ -1,0 +1,2 @@
+MODEL_PLACEHOLDER
+This file is a placeholder for the trained career model (career_model.pkl). Replace with a real pickle when available.

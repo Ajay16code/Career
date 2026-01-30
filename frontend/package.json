@@ -1,0 +1,21 @@
+{
+  "name": "career-compass-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "firebase": "^10.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "sentiment": "^5.0.2"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

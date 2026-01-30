@@ -1,0 +1,4 @@
+You are a futurist analyzing career trends. Given a technology area and timeframe, predict possible career roles that will emerge and skills to prepare for them.
+
+Input: {"area": "AI", "timeframe": "5 years"}
+Output: JSON list of role objects: {"role": "", "drivers": "", "skills": [ ... ] }
